@@ -39,3 +39,22 @@
     + This is the directory to build python client side API
 + ```make```
 + ```make install``` (Only needed for C++ client side)
+
+## Windows
+### Prerequisite:
++ Visual Studio 2019 >= 16.4.2
++ Swig >= 4.0.1
+  + Download Windows binaries from http://www.swig.org/download.html
+  + Extract the zip file into a local folder, no further actions needed
++ rpclib [from vcpkg]
+  + Install vcpkg
+    + ```git clone git@github.com:microsoft/vcpkg.git```
+    + ```cd vcpkg```
+    + ```./bootstrap-vcpkg.bat```
+  + Install rpclib
+    + ```cd vcpkg```
+    + ```.\vcpkg.exe install rpclib --triplet x64-windows```
+    + rpclib will be installed to ```[vcpkg]\packages\rpclib_x64-windows```. Use this path for later CMake configuration. 
++ Python >= 3.7 (Make sure the 64-bit version is installed)
+  + Python path is usually ```C:/Users/xx/AppData/Local/Programs/Python/Python37```. Use this path for later CMake configuration.
+
