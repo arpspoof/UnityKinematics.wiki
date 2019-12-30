@@ -1,4 +1,3 @@
-# Step 1 - Build Low Level Binaries
 ## Linux
 ### Prerequisite
 + CMake >= 3.15
