@@ -13,7 +13,7 @@
 + PythonLibs >= 3.7.4, PythonInterp (For client side Python binding only)
 
 ### Build:
-+ Clone this repository
++ ```git clone git@github.com:arpspoof/UnityKinematics.git```
 + ```mkdir build```
 + ```cd build```
 + ```cmake [Options] ..``` or ```cmake-gui``` (highly recommended), please configure these options:
@@ -45,7 +45,7 @@
 + Visual Studio 2019 >= 16.4.2
 + Swig >= 4.0.1
   + Download Windows binaries from http://www.swig.org/download.html
-  + Extract the zip file into a local folder, no further actions needed
+  + Extract the zip file into a local folder, no further actions needed. Use this path for later CMake configuration.
 + rpclib [from vcpkg]
   + Install vcpkg
     + ```git clone git@github.com:microsoft/vcpkg.git```
@@ -58,3 +58,21 @@
 + Python >= 3.7 (Make sure the 64-bit version is installed)
   + Python path is usually ```C:/Users/xx/AppData/Local/Programs/Python/Python37```. Use this path for later CMake configuration.
 
+### Build:
++ ```git clone git@github.com:arpspoof/UnityKinematics.git```
++ Open Visual Studio and choose **Open Folder** to open this directory
++ Visual Studio will automatically start to configure CMake. Please go through the following steps:
+  + Fix error _Could NOT find SWIG_
+    + Open CMake Settings Editor (Available from 'CMake Overview welcome page')
+    + In 'CMake varialble and cache' editor, set ```SWIG_EXECUTABLE``` to ```[swig]/swig.exe```
+    + save CMakeSettings.json and VS will reconfigure the project
+  + Configure CMake variables
+    + Again, open CMake Settings Editor
+    + At the very above, change Configuration name to ```x64-Release``` and Configuration type to ```Release```
+    + Change the following variables from 'CMake varialble and cache' editor
+      + Change ```RPCLIB_INCLUDE_DIR``` to ```[rpclib]/include```
+      + Change ```RPCLIB_LIBS_DIR``` to ```[rpclib]/lib```
+      + Change ```PYTHON_INCLUDE_PATH``` to ```[python]/include```
+      + Change ```PYTHON_LIB``` to ```[python]/libs``` (**NOT Lib**)
+    + save CMakeSettings.json and VS will reconfigure the project
+  + Right click on CMakeLists.txt, choose 'Build'
