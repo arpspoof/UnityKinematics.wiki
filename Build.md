@@ -62,7 +62,7 @@
 + ```git clone git@github.com:arpspoof/UnityKinematics.git```
 + Open Visual Studio and choose **Open Folder** to open this directory
 + Visual Studio will automatically start to configure CMake. Please go through the following steps:
-  + Fix error _Could NOT find SWIG_
+  + Fix error 'Could NOT find SWIG'
     + Open CMake Settings Editor (Available from 'CMake Overview welcome page')
     + In 'CMake varialble and cache' editor, set ```SWIG_EXECUTABLE``` to ```[swig]/swig.exe```
     + save CMakeSettings.json and VS will reconfigure the project
