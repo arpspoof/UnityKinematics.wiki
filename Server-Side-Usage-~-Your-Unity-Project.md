@@ -39,3 +39,9 @@ If you want to remove everything left in the scene, you can press key ```R```. T
 **Note**: Do not use this when client is still sending data, just waste bandwidth...
 
 ### Customize Your Server
+
+#### Change material / texture for primitives
+If you don't like the wood default style primitive objects, you can definitely create your own style. You first need to register your own materials in 'Controller' object. There's a property called 'Registered Materials' there for you to register the materials. For each custom material, give a name, and then drag the material to the slot. Next, objects using custom material with name X should be under group with the exact same name X. You need to create the dummy group container yourself from Unity Editor. Then any primitive objects created under this group will use your selected material.
+
+#### Skinning
+If you don't like primitive objects, you can use your complete skinned 3d model. You can treat the model as a group with objects with different names in it. Your client just need to tell you the **GLOBAL** transform of each individual object of your model. Then things will work as you expect. 
