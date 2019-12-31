@@ -72,6 +72,7 @@
       + Change ```RPCLIB_LIBS_DIR``` to ```[rpclib]/lib```
       + Change ```PYTHON_INCLUDE_PATH``` to ```[python]/include```
       + Change ```PYTHON_LIB``` to ```[python]/libs``` (**NOT Lib**)
+      + Change ```CSC_PATH``` to the path containing ```csc``` C# compiler. This is usually ```C:/Windows/Microsoft.NET/Framework64/v4.0.30319```
     + save CMakeSettings.json and VS will reconfigure the project
   + Right click on CMakeLists.txt, choose 'Build'
 
