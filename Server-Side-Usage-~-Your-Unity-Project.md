@@ -45,3 +45,6 @@ If you don't like the wood default style primitive objects, you can definitely c
 
 #### Skinning
 If you don't like primitive objects, you can use your complete skinned 3d model. You can treat the model as a group with objects with different names in it. Your client just need to tell you the **GLOBAL** transform of each individual object of your model. Then things will work as you expect. 
+
+### Server Behind NAT
+If your server is behind a NAT (usually a router) and wants to communicate with clients outside the NAT, you will need to configure upnp port forwarding on your router. A upnp port forwarding maps a port along with your public IP address to your local IP address and port. Your client needs to know the public IP and port. 
