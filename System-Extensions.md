@@ -27,7 +27,7 @@ Here ```name``` is just the name of the command. ```pi```, ```pf```, ```ps``` co
 To send a command, you just need to construct a command object and call ```SendCustomCommand``` on client side or ```CommandSender.Send``` on server side. You're free to choose what kind of parameters you use. However, pay slightly attention to the command name. Don't use command name with prefix **"\_sys\_"** because that's the prefix I'm using internally. Again, this is a small project and I don't want to be too conservative. 
 
 #### Handling an incoming command
-Commands will be delivered automatically, you just need to worry about how to handle them. On server side, this is extremely simple, we have prepared everything for you. Just checkout ```Scripts/Customize/CustomCommandHandler.cs``` and you'll know what to do. On client side, we need slightly more amount of work. Recall that in python tutorial [here](https://github.com/arpspoof/UnityKinematics/wiki/Client-Side-Usage-~-The-API#a-quick-python-client-tutorial), we already establish a dummy command handler. 
+Commands will be delivered automatically, you just need to worry about how to handle them. On server side, this is extremely simple, we have prepared everything for you. Just checkout ```Scripts/Customize/CustomCommandHandler.cs``` and you'll know what to do. On client side, we need slightly more amount of work. Recall that in python tutorial [here](https://github.com/arpspoof/UnityKinematics/wiki/Client-Side-Usage-~-Start-Up#a-quick-python-client-tutorial), we already establish a dummy command handler. 
 ```python
 class CommandHandler(AbstractCommandHandler):
     def HandleCommand(self, cmd):
