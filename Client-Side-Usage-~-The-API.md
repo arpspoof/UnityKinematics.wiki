@@ -29,3 +29,73 @@ struct FrameState
     std::vector<GroupState> groups;
 };
 ```
+```c++
+struct Command
+{
+    std::string name;
+    std::vector<int> pi;
+    std::vector<float> pf;
+    std::vector<std::string> ps;
+    Command() {}
+    Command(std::string name) :name(name) {}
+};
+```
+#### Abstract classes
+```c++
+class AbstractDataProvider
+{
+public:
+    virtual FrameState GetCurrentState() const = 0;
+    virtual ~AbstractDataProvider() {}
+};
+```
+```c++
+class AbstractCommandHandler
+{
+public:
+    virtual void HandleCommand(const Command& cmd) const = 0;
+    virtual ~AbstractCommandHandler() {}
+};
+```
+#### Methods
+```c++
+void InitRenderController(
+    const std::string& serverAddr, 
+    unsigned short serverPort,
+    const std::string& localAddr, 
+    unsigned short commandHandlingPort, 
+    int maxPhysicalFPS, 
+    AbstractDataProvider* dataProvider, 
+    AbstractCommandHandler* commandHandler
+);
+```
+```c++
+void CreatePrimitive(
+    const std::string& type, 
+    const std::string& groupName,
+    const std::string& objectName,
+    float param0,
+    float param1,
+    float param2
+);
+```
+```c++
+void Tick(float physicalTimeStep);
+```
+```c++
+void SendCustomCommand(const Command& cmd);
+```
+```c++
+// You must dispose resources before exiting the client
+void DisposeRenderController();
+```
+```c++
+// Call this if you would like to pause the client and server in your client code
+void Pause(bool setPauseTo = true);
+```
+```c++
+// Physical FPS determines how many physical frames in one physical second should be rendered.
+// This is usually controlled automatically.
+// Call this if you would like to take over the control on client side.
+void SetPhysicalFPS(int fps);
+```
