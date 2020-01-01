@@ -102,3 +102,5 @@ After building this project, you should run ```make install``` to generate these
 ```
 #### Link rpclib to your client project
 In general, you also need to link rpclib to your project. You can refer to our build instructions on how to get the rpclib libraries.
+#### Side notes
+Server headers and libraries are not used unless you would like to develop C++ rendering server yourself. This is generally unwise since Unity can already get the job done really straightforwardly. 
