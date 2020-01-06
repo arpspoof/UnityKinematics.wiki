@@ -1,5 +1,6 @@
 ## Preliminaries
 **Unity Recorder** is only the unity plugin needed. Please make sure you've first upgraded your Unity Editor to the newest version (2019+) otherwise things may not work.
+
 **Installation guide**
 + Open your Unity project, go to **Window** -> **Package Manager**.
 + Click on **Advanced**, choose **Show preview packages**, choose Yes.
