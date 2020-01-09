@@ -60,20 +60,19 @@
 + ```git clone git@github.com:arpspoof/UnityKinematics.git```
 + Open Visual Studio and choose **Open Folder** to open this directory
 + Visual Studio will automatically start to configure CMake. Please go through the following steps:
-  + Fix error 'Could NOT find SWIG'
-    + Open CMake Settings Editor (Available from 'CMake Overview welcome page')
-    + In 'CMake varialble and cache' editor, set ```SWIG_EXECUTABLE``` to ```[swig]/swig.exe```
-    + save CMakeSettings.json and VS will reconfigure the project
-  + Configure CMake variables
-    + Again, open CMake Settings Editor
-    + At the very above, change Configuration name to ```x64-Release``` and Configuration type to ```Release```
-    + Change the following variables from 'CMake varialble and cache' editor
-      + Change ```RPCLIB_INCLUDE_DIR``` to ```[rpclib]/include```
-      + Change ```RPCLIB_LIBS_DIR``` to ```[rpclib]/lib```
-      + Change ```PYTHON_INCLUDE_PATH``` to ```[python]/include```
-      + Change ```PYTHON_LIB``` to ```[python]/libs``` (**NOT Lib**)
-      + Change ```CSC_PATH``` to the path containing ```csc``` C# compiler. This is usually ```C:/Windows/Microsoft.NET/Framework64/v4.0.30319```
-    + save CMakeSettings.json and VS will reconfigure the project
+  + Open CMake Settings Editor
+  + At the very above, change Configuration name to ```x64-Release``` and Configuration type to ```Release```
+  + Open CMake Settings Editor (Available from 'CMake Overview welcome page'), configure the following CMake variables
+    + Change ```SWIG_DIR``` to ```[swig]/Lib```
+    + Change ```SWIG_EXECUTABLE``` to ```[swig]/swig.exe```
+    + Change ```SWIG_VERSION``` to the correct one, like ```4.0.1```
+    + Change ```RPCLIB_INCLUDE_DIR``` to ```[rpclib]/include```
+    + Change ```RPCLIB_LIBS_DIR``` to ```[rpclib]/lib```
+    + Change ```PYTHON_INCLUDE_PATH``` to ```[python]/include```
+    + Change ```PYTHON_LIB``` to ```[python]/libs``` (**NOT Lib**)
+    + Change ```CSC_PATH``` to the path containing ```csc``` C# compiler. This is usually ```C:/Windows/Microsoft.NET/Framework64/v4.0.30319```
+  + save CMakeSettings.json and VS will reconfigure the project
   + Right click on CMakeLists.txt, choose 'Build'
+  + If C++ client is needed, also run 'Install'
 
 
